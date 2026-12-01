@@ -38,5 +38,3 @@ My research focuses on **neural program synthesis for reasoning and generalizati
 I also work on **LLM-based agents**, where language and code provide complementary ways to represent and execute programs. Our [**OPINE-World**](https://david-courtis.github.io/opine-world/) learns executable world models through interaction and uses them for planning, reaching **#1 on the ARC-AGI-3 community leaderboard**.
 
 Before returning to academia, I spent about ten years in industry, co-founding **AIH Technology** and **Veriplum** and leading AI R&D and technology development.
-
-In 2026, I received the **Edwin Edward Hart Graduate Award** from the University of Toronto’s Faculty of Applied Science & Engineering.
