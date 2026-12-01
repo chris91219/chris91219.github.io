@@ -31,10 +31,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m a PhD student in **Mechanical and Industrial Engineering** at the **University of Toronto**, advised by **Prof. Scott Sanner** and **Prof. Elias Khalil**. I hold a **Bachelor of Computer Science (Honours)** from the **University of Waterloo**.
+I’m a PhD student in **Mechanical and Industrial Engineering** at the **University of Toronto**, advised by **Prof. Scott Sanner** and **Prof. Elias Khalil**. I hold an **MEng in Mechanical and Industrial Engineering** from the University of Toronto and a **Bachelor of Computer Science (Honours)** from the **University of Waterloo**.
 
-I believe programs are taking on two new forms: **natural-language instructions executed by LLMs**, and **neural networks whose architectures and weights encode executable behavior**. I study how these programs can be learned from data through world modelling—and how they can recombine existing knowledge to generalize beyond training. Our work on [**Structure-Aware Graph Hypernetworks**](https://openreview.net/forum?id=x7zOzUwtR7) demonstrates one path forward.
+My research focuses on **neural program synthesis for reasoning and generalization**. I view neural networks as executable programs, with their architectures and weights encoding the computation. I study how to generate and compose these programs to solve tasks beyond those seen during training. Our [**Structure-Aware Graph Hypernetworks**](https://openreview.net/forum?id=x7zOzUwtR7) work (**ICLR 2026**) generates neural programs for unseen task parameters without per-task fine-tuning. My current work explores **compositional generalization**: recombining learned operations to solve new tasks through differentiable neural interpreters.
 
-Before returning to academia, I co-founded **AIH Technology** and **Veriplum**, leading AI R&D and technology development. That builder’s perspective keeps my research ambitious, grounded, and executable.
+I also work on **LLM-based agents**, where language and code provide complementary ways to represent and execute programs. Our [**OPINE-World**](https://david-courtis.github.io/opine-world/) learns executable world models through interaction and uses them for planning, reaching **#1 on the ARC-AGI-3 community leaderboard**.
+
+Before returning to academia, I spent about ten years in industry, co-founding **AIH Technology** and **Veriplum** and leading AI R&D and technology development.
 
 In 2026, I received the **Edwin Edward Hart Graduate Award** from the University of Toronto’s Faculty of Applied Science & Engineering.
