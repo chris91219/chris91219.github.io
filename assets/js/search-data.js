@@ -384,8 +384,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-gave-an-invited-talk-on-our-paper-certifiable-boolean-reasoning-is-universal-with-hrad-ghoukasian-mcmaster-university-as-part-of-the-fields-institute-s-mathematical-ai-seminar-talk-details",
+            },},{id: "news-gave-an-invited-talk-on-our-paper-certifiable-boolean-reasoning-is-universal-with-hrad-ghoukasian-and-dennis-zvigelsky-both-at-mcmaster-university-as-part-of-the-fields-institute-s-mathematical-ai-seminar-talk-details",
           title: 'Gave an invited talk on our paper Certifiable Boolean Reasoning Is Universal with...',
+          description: "",
+          section: "News",},{id: "news-i-was-selected-as-a-university-of-toronto-nominee-for-the-2026-google-phd-fellowship-advancing-to-the-international-competition-thank-you-to-my-supervisors-and-the-university-for-their-support",
+          title: 'I was selected as a University of Toronto nominee for the 2026 Google...',
           description: "",
           section: "News",},{id: "news-our-paper-structure-aware-graph-hypernetworks-for-neural-program-synthesis-was-published-at-iclr-2026-view-the-poster",
           title: 'Our paper Structure-Aware Graph Hypernetworks for Neural Program Synthesis was published at ICLR...',
