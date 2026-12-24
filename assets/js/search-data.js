@@ -384,8 +384,8 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-gave-an-invited-talk-on-our-paper-certifiable-boolean-reasoning-is-universal-with-hrad-ghoukasian-and-dennis-zvigelsky-both-at-mcmaster-university-as-part-of-the-fields-institute-s-mathematical-ai-seminar-talk-details",
-          title: 'Gave an invited talk on our paper Certifiable Boolean Reasoning Is Universal with...',
+            },},{id: "news-gave-an-invited-talk-with-hrad-ghoukasian-and-dennis-zvigelsky-both-at-mcmaster-university-at-the-fields-institute-s-mathematical-ai-seminar-we-presented-an-early-version-of-our-iclr-2027-poster-paper-on-certifiable-boolean-reasoning-talk-details",
+          title: 'Gave an invited talk with Hrad Ghoukasian and Dennis Zvigelsky (both at McMaster...',
           description: "",
           section: "News",},{id: "news-i-was-selected-as-a-university-of-toronto-nominee-for-the-2026-google-phd-fellowship-advancing-to-the-international-competition-thank-you-to-my-supervisors-and-the-university-for-their-support",
           title: 'I was selected as a University of Toronto nominee for the 2026 Google...',
@@ -404,6 +404,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-work-with-david-courtis-and-scott-sanner-on-opine-world-won-third-place-in-the-arc-prize-2026-paper-awards-thank-you-to-the-arc-prize-team-for-the-recognition-official-results",
           title: 'Our work with David Courtis and Scott Sanner on OPINE-World won third place...',
+          description: "",
+          section: "News",},{id: "news-two-of-our-papers-were-accepted-at-iclr-2027-anastasis-kratsios-and-i-share-first-authorship-on-universal-boolean-reasoning-is-certifiable-via-stochastic-boolean-circuits-with-hrad-ghoukasian-and-dennis-zvigelsky-i-also-worked-with-will-xu-scott-sanner-and-elias-khalil-on-belief-propagation-enables-compositional-diffusion-for-constraint-reasoning",
+          title: 'Two of our papers were accepted at ICLR 2027! Anastasis Kratsios and I...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
